@@ -15,7 +15,7 @@ jobs:
       - name: Check out profile repository
         uses: actions/checkout@v4
 
-      - name: Update README repository list
+      - name: Update README with the five most recently active repositories
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -51,7 +51,7 @@ jobs:
 
           lines = [
               "<!-- ACTIVE-REPOS:START -->",
-              "| Repositorio | Última actividad | Descripción |",
+              "| Repository | Last active | Description |",
               "|:--|:--|:--|",
           ]
 
@@ -59,7 +59,7 @@ jobs:
               name = repo["name"]
               link = repo["html_url"]
               pushed = repo["pushed_at"][:10] if repo["pushed_at"] else "—"
-              description = (repo["description"] or "Sin descripción")
+              description = (repo["description"] or "No description")
               description = description.replace("|", "\\|")
               lines.append(
                   f"| [{name}]({link}) | {pushed} | {description} |"
@@ -81,7 +81,7 @@ jobs:
               file.write(updated)
           PY
 
-      - name: Commit README update
+      - name: Commit and push README changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
