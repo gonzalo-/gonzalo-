@@ -26,11 +26,11 @@ K.I.S.S
 <!-- ACTIVE-REPOS:START -->
 | Repository | Last active | Description |
 |:--|:--|:--|
+| [hackers](https://github.com/gonzalo-/hackers) | 2026-11-30 | random scenes from the movie hackers |
 | [magi](https://github.com/gonzalo-/magi) | 2026-11-29 | The MAGI screen from Evangelion as a three-way random picker. |
 | [cyberpunk](https://github.com/gonzalo-/cyberpunk) | 2026-11-24 | Cyberpunk stuff |
 | [zbxmon](https://github.com/gonzalo-/zbxmon) | 2026-11-22 | Android App to monitor your Zabbix server |
 | [termbarc](https://github.com/gonzalo-/termbarc) | 2025-10-08 | C version of termbar |
-| [ads-fuck-off](https://github.com/gonzalo-/ads-fuck-off) | 2024-08-02 | No description |
 <!-- ACTIVE-REPOS:END -->
 
 ### `// TOOLCHAIN`
